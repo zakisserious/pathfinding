@@ -4,7 +4,7 @@ An interactive web app for visualizing 6 pathfinding algorithms in real-time. Dr
 
 ## Live Demo
 
-[**Try it live**](https://your-app.vercel.app) <!-- Update this link after deployment -->
+[**Try it live**](https://pathfinding-ecru.vercel.app/)
 
 ## Features
 
